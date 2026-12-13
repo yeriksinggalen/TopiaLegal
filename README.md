@@ -40,7 +40,7 @@ These documents are intended for public access and may be used for application c
 
 ### Contact
 
-For legal or privacy-related inquiries, please use the official support channel provided by the TOPIA application owner.
+For legal or privacy-related inquiries, please contact Yerik Afrianto Singgalen at singgalen.yerik@gmail.com.
 
 ---
 
